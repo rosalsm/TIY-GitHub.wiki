@@ -6,20 +6,18 @@ remember to
   for _mobile.scss
 
         ```
-          @media only screen
-             and (min-device-width: 320px)
-             and (max-device-width: 568px)
-             and (-webkit-min-device-pixel-ratio: 2) {
+          @media only screen and (max-device-width: 568px){
+            
                      
              }
+
         ```
+
   for _tablet.scss
 
      ```
-         @media only screen
-              and (min-device-width: 768px)
-              and (max-device-width: 1024px)
-              and (-webkit-min-device-pixel-ratio:1) {
+         @media only screen and (max-device-width: 1024px){
+             
 
              }
 
