@@ -1,7 +1,7 @@
 remember to 
 
-       `@import "mobile" and "tablet" //custom styles// in your main.scss for your _mobile.scss and 
-         _tablet.scss`
+       `@import "mobile" and "tablet" //custom styles// in your main.scss for 
+        your _mobile.scss and _tablet.scss`
        
   for _mobile.scss
 
