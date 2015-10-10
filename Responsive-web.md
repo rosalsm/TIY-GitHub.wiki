@@ -1,8 +1,9 @@
 remember to 
 
-       `@import "mobile" and "tablet" //custom styles// in your main.scss`
+       `@import "mobile" and "tablet" //custom styles// in your main.scss for your _mobile.scss and 
+         _tablet.scss`
        
-  for mobile.scss
+  for _mobile.scss
 
         ```
           @media only screen
@@ -12,7 +13,7 @@ remember to
                      
              }
         ```
-  for tablet.scss
+  for _tablet.scss
 
      ```
          @media only screen
