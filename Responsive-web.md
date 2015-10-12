@@ -10,6 +10,8 @@ remember to
             
                      
              }
+            and (max-device-width: 568px)
+            and (-webkit-min-device-pixel-ratio: 2)
 
         ```
 
@@ -20,6 +22,7 @@ remember to
              
 
              }
-
+            and (max-device-width: 1024px)
+            and (-webkit-min-device-pixel-ratio:1)
     ```
 
