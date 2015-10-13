@@ -1,7 +1,14 @@
-Remember how to link lodash and company!!!!
+```
+     normalizr, fonts, csswhich wirede
+
+ </head>
+
+
+
+Remember how to link lodash and company!!!!(bower:js, angular, jQuery
 ```
   </section>
-
+        <script src="../bower_components/"></script>
         <script src="../bower_components/jquery/dist/jquery.js"></script>
         <script src="../bower_components/lodash/lodash.js"></script>
         <script src="js/plugins.js"></script>
