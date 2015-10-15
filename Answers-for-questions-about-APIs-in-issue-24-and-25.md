@@ -81,6 +81,6 @@ Each listing can have up to five images, uploaded by the seller. Use either the 
 What actions and endpoints exist for each of these Resources?
 What parameters do each endpoint require or accept?
 What fields are returned for each Resource, specifically:
-an individual product?
-a group or collection of products?
+an individual product? listing
+a group or collection of products? shop
 What additional fields can be requested for each?
