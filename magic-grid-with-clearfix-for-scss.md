@@ -1,3 +1,4 @@
+```
 // Main Styles: main.scss
 main.container {
  @extend .grid;
@@ -70,3 +71,4 @@ main.container {
     display: inherit;
   }
 }
+```
