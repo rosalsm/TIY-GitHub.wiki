@@ -5,10 +5,22 @@ GulpJS
 npm install -global gulp
 
 ```
-local (for each repo)
+local (for each new repo)
 
 ```
-bower install
+npm init
 
 npm install node-sass
+            bower
+            browser-sync
+            gulp
+            wiredep
+
+bower init
+
+bower install -- save angular
+                      jquery
+                      modernizr
+                      normalize.css
+                      font-awesome
 
