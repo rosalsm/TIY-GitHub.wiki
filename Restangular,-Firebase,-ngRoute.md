@@ -38,3 +38,27 @@ You need to use authentication (the process of proving user's identity) using yo
 
 #### What format does Firebase expect data to be in?
 All Firebase database data is stored as JSON objects.
+
+## ngRoute
+
+The `ngRoute` module provides routing and deeplinking services and directives for angular apps.
+
+
+#### How do I define...
+#### ...a route for my application with ngRouter?
+
+`$route` is used for deep-liking URLs to controllers and views(HTML partials). It watches `$location.url() and tries to map the path to an existing route definition
+
+#### ...dynamic pieces (params) to routes?
+
+`$routeParams` service allows you to retrieve the current set of route parameters.
+The route parameters are a combination of `$location`'s`search()` and `path()` parameters are extracted when the `$route` path is matched.
+
+#### ...the template to load for a route?
+
+#### ...the controller to trigger for a route?
+
+#### How do I retrieve...
+#### ...the params from a route in a controller?
+
+#### ...the controller for a route in the view?
