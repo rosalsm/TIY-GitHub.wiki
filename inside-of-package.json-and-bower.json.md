@@ -1,4 +1,5 @@
  `package.json` has to be in the same level than index.html?? no, just follow the path
+```
   "main": "index.js",
   "scripts": {
     "test": "mocha",
@@ -12,6 +13,7 @@
     "mocha": "^2.3.3",
     "node-sass": "^3.3.3",
     "wiredep": "^2.2.2"
+```
 
 ```
   "main": "src/index.html",
