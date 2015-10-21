@@ -7,7 +7,7 @@ To make it work:
 
 1. `npm install --save-dev wiredep`
 
-2. index.html 
+2. index.html  :css will be in the `<head>` and :js will be at the end of the `<body>`
 ```    
 <!--bower:js or :css -->
 <!--endbower -->
