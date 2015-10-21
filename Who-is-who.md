@@ -1,6 +1,12 @@
 ## Wiredep
 
 Automatically wires up your Bower components to your HTML/(S)CSS based on dependencies (i.e. it automatically includes them in the correct order!)
+It needs bower install.
+To make it work:
+1. `npm install --save-dev wiredep`
+2. index.html <!--bower:ext -->
+   scss //bower:scss
+3. npm run wiredep (install wiredep local better than global)
 
 ## Modernizr
 
