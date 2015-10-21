@@ -7,10 +7,14 @@ To make it work:
 
 1. `npm install --save-dev wiredep`
 
-2. index.html <!--bower:ext -->
-   scss //bower:scss
+2. index.html 
+```    
+<!--bower:js or :css -->
+<!--endbower -->
+```
+   name.scss //bower:scss
 
-3. npm run wiredep (install wiredep local better than global)
+3. `npm run wiredep` (install wiredep local better than global)
 
 ## Modernizr
 
