@@ -1,4 +1,33 @@
+## Gulp 
+Install gulp globally
+
+`npm  install -g gulp`
+
+ Helps you with the process of cleaning dist and creating it again for deploy
+
+
+```
+npm install --save-dev gulp
+npm run gulp
+```
+In .js
+```
+var gulp = require('gulp');
+
+gulp.task('move-js', function(){
+
+}
+```
+after pre determine what to do we go to terminal
+`gulp move-js`
+
+`gulp --tasks` tells us what we have pre ready to do
+
+After prefix all the work to do, we run
+`gulp`
+
 ## Wiredep
+
 
 Automatically wires up your Bower components to your HTML/(S)CSS based on dependencies (i.e. it automatically includes them in the correct order!)
 It needs bower install.
