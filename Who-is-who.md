@@ -16,6 +16,12 @@ To make it work:
 
 3. `npm run wiredep` (install wiredep local better than global)
 
+4. after installing npm, bower and whatever you want to connect (ex font-awesome)
+```
+wiredep --verbose --src src/scss/main.scss
+```
+
+
 ## Modernizr
 
 Modernizr is a JavaScript library that detects which HTML5 and CSS3 features your visitor's browser supports. In detecting feature support, it allows developers to test for some of the new technologies and then provide fallbacks for browsers that do not support them.
