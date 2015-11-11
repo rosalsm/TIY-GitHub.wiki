@@ -1,5 +1,5 @@
 from Lacey: Including the advice of using everything in the 3 views or maybe some view could be overwritten!!!!!
-
+```
 @media (max-width: 767px) {           //MOBILE
 
 }
@@ -12,7 +12,7 @@ from Lacey: Including the advice of using everything in the 3 views or maybe som
 
 }
 
-
+```
 remember to 
 
        `@import "mobile" and "tablet" //custom styles// in your main.scss for 
