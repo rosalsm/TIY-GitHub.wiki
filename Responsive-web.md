@@ -1,3 +1,17 @@
+from Lacey: Including the advice of using everything in the 3 views or maybe some view could be overwritten!!!!!
+@media (max-width: 767px) {           //MOBILE
+}
+
+@media (max-width: 1024px) and (min-width: 768px){      //TABLET
+
+}
+
+
+@media (min-width: 1025px) {            //DESKTOP
+
+}
+
+
 remember to 
 
        `@import "mobile" and "tablet" //custom styles// in your main.scss for 
